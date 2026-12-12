@@ -18,6 +18,25 @@
 
 ## 🕹️ Featured projects
 
+### [BACKROOMS: No Way Out](https://github.com/SrTibii/Backrooms) 👁️
+*3D first-person horror and puzzle game | Solo project*
+
+Systems implemented:
+- Custom first-person controller with sprint, stamina, crouching, head bob, camera sway, and VHS zoom
+- Enemy AI with state-based behavior, NavMesh patrol, player detection, pursuit, and search system
+- Locker hiding system integrated with enemy AI
+- Centralized interaction and object pickup system
+- Multiple puzzle systems including color panels, safe, vending machine, and generators
+- Centralized audio manager with persistent volume settings
+- VHS visual effects including camera movement, tracking glitches, and CRT effects
+- Main menu, pause menu, and configurable options system
+- Complete gameplay flow with key collection, escape, victory, and game over states
+
+🔗 [View on The Rookies](https://www.therookies.co/projects/105547)
+🔗 [View on Itch.io](https://tibii.itch.io/backrooms-no-way-out)
+
+---
+
 ### [Aceitunator](https://github.com/SrTibii/Aceitunator) 🫒
 *2D physics-based golf-style game | Team project*
 
@@ -33,17 +52,21 @@ Systems implemented:
 
 ---
 
-### [Sea of Eternal Plunder](https://www.therookies.co/projects/93669) 🚢
-*3D sea runner | Solo project*
+### [SuperBus](https://github.com/Unaiarias/EMTJuegoSuperBus) 🚌
+*2.5D action game | Team project*
 
 Systems implemented:
-- Procedural obstacle generation using Perlin Noise
-- Difficulty system with 3 dynamic modes (logic-based, not just numerical scaling)
-- Post-death minigame against AI using search algorithms (linear, binary, ternary)
-- Complete game state management system
+- Rigidbody-based player controller with 2.5D camera
+- Melee combat system with combos, score multiplier, and enemy interactions
+- Special abilities (Bomb & Shield) with cooldown management
+- Randomized power-up spawning and pickup system
+- Health, score, regeneration, and progression systems
+- Main menu, HUD, pause menu, settings, victory, and game over screens
+- Audio integration, VFX, gameplay feedback, and art integration
+- Level integration, gameplay balancing, NavMesh baking, and final polish
 
-🔗 [View on The Rookies](https://www.therookies.co/projects/93669)
-🔗 [View on Itch.io](https://tibii.itch.io/seaofeternalplunder)
+🔗 [View on The Rookies](https://www.therookies.co/projects/104650)
+🔗 [View on Itch.io](https://tibii.itch.io/superbus)
 
 ---
 
@@ -80,41 +103,19 @@ Systems implemented:
 
 ---
 
-### [SuperBus](https://github.com/Unaiarias/EMTJuegoSuperBus) 🚌
-*2.5D action game | Team project*
+### [Sea of Eternal Plunder](https://www.therookies.co/projects/93669) 🚢
+*3D sea runner | Solo project*
 
 Systems implemented:
-- Rigidbody-based player controller with 2.5D camera
-- Melee combat system with combos, score multiplier, and enemy interactions
-- Special abilities (Bomb & Shield) with cooldown management
-- Randomized power-up spawning and pickup system
-- Health, score, regeneration, and progression systems
-- Main menu, HUD, pause menu, settings, victory, and game over screens
-- Audio integration, VFX, gameplay feedback, and art integration
-- Level integration, gameplay balancing, NavMesh baking, and final polish
+- Procedural obstacle generation using Perlin Noise
+- Difficulty system with 3 dynamic modes (logic-based, not just numerical scaling)
+- Post-death minigame against AI using search algorithms (linear, binary, ternary)
+- Complete game state management system
 
-🔗 [View on The Rookies](https://www.therookies.co/projects/104650)
-🔗 [View on Itch.io](https://tibii.itch.io/superbus)
+🔗 [View on The Rookies](https://www.therookies.co/projects/93669)
+🔗 [View on Itch.io](https://tibii.itch.io/seaofeternalplunder)
 
 ---
-
-### [BACKROOMS: No Way Out](https://github.com/SrTibii/Backrooms) 👁️
-*3D first-person horror and puzzle game | Solo project*
-
-Systems implemented:
-- Custom first-person controller with sprint, stamina, crouching, head bob, camera sway, and VHS zoom
-- Enemy AI with state-based behavior, NavMesh patrol, player detection, pursuit, and search system
-- Locker hiding system integrated with enemy AI
-- Centralized interaction and object pickup system
-- Multiple puzzle systems including color panels, safe, vending machine, and generators
-- Centralized audio manager with persistent volume settings
-- VHS visual effects including camera movement, tracking glitches, and CRT effects
-- Main menu, pause menu, and configurable options system
-- Complete gameplay flow with key collection, escape, victory, and game over states
-
-🔗 [View on The Rookies](https://www.therookies.co/projects/105547)
-🔗 [View on Itch.io](https://tibii.itch.io/backrooms-no-way-out)
-
 
 ## 📫 Dónde encontrarme
 
